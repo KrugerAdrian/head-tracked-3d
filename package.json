@@ -1,0 +1,21 @@
+{
+  "name": "head-tracking",
+  "version": "1.0.0",
+  "description": "Reusable webcam head-tracking module (MediaPipe Face Landmarker) with pose math and camera-mapping helpers for 3D/head-coupled perspective apps.",
+  "license": "ISC",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./headTracker": "./src/headTracker.js",
+    "./pose": "./src/pose.js",
+    "./overlay": "./src/overlay.js"
+  },
+  "scripts": {
+    "setup": "node scripts/setup-assets.mjs",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.32"
+  }
+}

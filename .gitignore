@@ -1,0 +1,6 @@
+node_modules
+public/mediapipe/wasm/vision_wasm_internal.js
+public/mediapipe/wasm/vision_wasm_internal.wasm
+public/models/face_landmarker.task
+.DS_Store
+*.log
