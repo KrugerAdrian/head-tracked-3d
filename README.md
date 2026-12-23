@@ -2,7 +2,7 @@
 
 Reusable, on-device webcam head-tracking for browser 3D apps.
 
-This is the head-tracking core extracted from [Parallax](https://github.com/KrugerAdrian/head-tracked-3d): it uses **MediaPipe Face Landmarker** to read a face pose from the webcam and maps it into camera offsets you can apply to a Three.js (or any 3D) scene for a head-coupled / parallax perspective.
+Reusable head-tracking core for web 3D apps: it uses **MediaPipe Face Landmarker** to read a face pose from the webcam and maps it into camera offsets you can apply to a Three.js (or any 3D) scene for a head-coupled / parallax perspective.
 
 ## What's included
 
